@@ -7,8 +7,8 @@
     --postal-bg: #f8fafc;
     --postal-surface: #ffffff;
     --postal-surface-hover: #f1f5f9;
-    --postal-text: #1e293b;
-    --postal-text-muted: #64748b;
+    --postal-text: #000000;
+    --postal-text-muted: #333333;
     --postal-border: #e2e8f0;
     --postal-primary: #3b82f6;
     --postal-primary-hover: #2563eb;
@@ -442,8 +442,12 @@
 }
 
 /* Settings Form overrides */
-.postal-settings-form .form-table th {
-    color: var(--postal-text);
+.postal-settings-form,
+.postal-settings-form .form-table th,
+.postal-settings-form .form-table td,
+.postal-settings-form p,
+.postal-settings-form label {
+    color: #000000 !important;
 }
 
 /* Badges */
@@ -863,7 +867,12 @@
 .wp-list-table.postal_logs th,
 .wp-list-table.postal_logs td {
     border-color: var(--postal-border);
-    color: var(--postal-text);
+    color: #000000 !important;
+}
+
+.wp-list-table.postal_logs td strong,
+.wp-list-table.postal_logs td a.row-title {
+    color: #000000 !important;
 }
 
 .wp-list-table.postal_logs thead th,

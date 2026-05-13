@@ -3,7 +3,7 @@
  * Plugin Name: Postal Server
  * Plugin URI:  https://github.com/goonline-ma/postalserver-wp
  * Description: Send all WordPress emails through your Postal Server instance via its HTTP API. Features a setup wizard, connection testing, detailed mail logs, and an analytics dashboard.
- * Version:     1.0.0
+ * Version:     1.0.1
  * Author:      goonline.ma
  * Author URI:  https://goonline.ma
  * License:     GPL v2 or later
@@ -22,7 +22,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 // ─── Constants ───────────────────────────────────────────────────────────────
 
-define( 'POSTAL_VERSION', '1.0.0' );
+define( 'POSTAL_VERSION', '1.0.1' );
 define( 'POSTAL_DB_VERSION', '1.0.0' );
 define( 'POSTAL_PLUGIN_FILE', __FILE__ );
 define( 'POSTAL_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );

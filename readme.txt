@@ -4,7 +4,7 @@ Tags: email, smtp, postal server, mail delivery, logging
 Requires at least: 5.7
 Tested up to: 6.5
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -61,6 +61,9 @@ By default, logs are kept for 30 days. You can change this retention period (or 
 3. **Setup Wizard**: Easy step-by-step configuration.
 
 == Changelog ==
+
+= 1.0.1 =
+* Tweak: Fixed text color visibility on light backgrounds for the Mail Logs table and Settings page.
 
 = 1.0.0 =
 * Initial release.
